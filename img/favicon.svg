@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024"><title>Moving Parts app icon</title>
+<defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#070B24"/><stop offset="0.45" stop-color="#1B1B4F"/><stop offset="0.8" stop-color="#3F2D73"/><stop offset="1" stop-color="#7A4384"/></linearGradient></defs><rect width="1024" height="1024" fill="url(#sky)"/>
+<defs>
+<radialGradient id="disc" cx="0.38" cy="0.32" r="0.85"><stop offset="0" stop-color="#FFF8E2"/><stop offset="0.5" stop-color="#FFE7A3"/><stop offset="1" stop-color="#FFB27A"/></radialGradient>
+<radialGradient id="discIn" cx="0.38" cy="0.32" r="0.85"><stop offset="0" stop-color="#FFFCEE"/><stop offset="0.5" stop-color="#F6F0C4"/><stop offset="1" stop-color="#F0D3AC"/></radialGradient>
+<radialGradient id="halo"><stop offset="0.55" stop-color="#E9787D" stop-opacity="0.5"/><stop offset="1" stop-color="#E9787D" stop-opacity="0"/></radialGradient>
+<linearGradient id="glass" x1="0" y1="0" x2="0.35" y2="1"><stop offset="0" stop-color="#9FF4EC" stop-opacity="0.36"/><stop offset="0.5" stop-color="#2FD6D0" stop-opacity="0.2"/><stop offset="1" stop-color="#2FD6D0" stop-opacity="0.12"/></linearGradient>
+<linearGradient id="rim" gradientUnits="userSpaceOnUse" x1="484" y1="116" x2="888" y2="906"><stop offset="0" stop-color="#F2FFFD"/><stop offset="0.45" stop-color="#7FE8E2"/><stop offset="1" stop-color="#2FD6D0"/></linearGradient>
+<clipPath id="out"><path clip-rule="evenodd" d="M-9000 -9000H18000V18000H-9000Z M538 116H834A54 54 0 0 1 888 170V852A54 54 0 0 1 834 906H538A54 54 0 0 1 484 852V170A54 54 0 0 1 538 116Z"/></clipPath>
+<clipPath id="pane"><path d="M538 116H834A54 54 0 0 1 888 170V852A54 54 0 0 1 834 906H538A54 54 0 0 1 484 852V170A54 54 0 0 1 538 116Z"/></clipPath>
+</defs>
+<g clip-path="url(#out)"><circle cx="452" cy="588" r="469" fill="url(#halo)"/><circle cx="452" cy="588" r="268" fill="url(#disc)"/></g>
+<path d="M538 116H834A54 54 0 0 1 888 170V852A54 54 0 0 1 834 906H538A54 54 0 0 1 484 852V170A54 54 0 0 1 538 116Z" fill="#070B24" fill-opacity="0.42"/><path d="M538 116H834A54 54 0 0 1 888 170V852A54 54 0 0 1 834 906H538A54 54 0 0 1 484 852V170A54 54 0 0 1 538 116Z" fill="url(#glass)"/>
+<g clip-path="url(#pane)"><circle cx="452" cy="438" r="469" fill="url(#halo)"/><circle cx="452" cy="438" r="268" fill="url(#discIn)"/>
+<path fill-rule="evenodd" d="M538 116H834A54 54 0 0 1 888 170V852A54 54 0 0 1 834 906H538A54 54 0 0 1 484 852V170A54 54 0 0 1 538 116ZM538 150H834A20 20 0 0 1 854 170V852A20 20 0 0 1 834 872H538A20 20 0 0 1 518 852V170A20 20 0 0 1 538 150Z" fill="#FFFFFF" fill-opacity="0.12"/>
+<path d="M686 116H831.44L594.44 906H449ZM859.72 116H888L651 906H622.72Z" fill="#FFFFFF" fill-opacity="0.08"/></g>
+<path d="M538 150H834A20 20 0 0 1 854 170V852A20 20 0 0 1 834 872H538A20 20 0 0 1 518 852V170A20 20 0 0 1 538 150Z" fill="none" stroke="#FFFFFF" stroke-opacity="0.45" stroke-width="0.01"/>
+<path fill-rule="evenodd" d="M538 101H834A69 69 0 0 1 903 170V852A69 69 0 0 1 834 921H538A69 69 0 0 1 469 852V170A69 69 0 0 1 538 101ZM538 131H834A39 39 0 0 1 873 170V852A39 39 0 0 1 834 891H538A39 39 0 0 1 499 852V170A39 39 0 0 1 538 131Z" fill="url(#rim)"/>
+</svg>
